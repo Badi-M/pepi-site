@@ -1,0 +1,141 @@
+// HABER LİSTESİ. Yeni haber eklemek için bir { ... }, bloğunu kopyala, en üste yapıştır, içini değiştir.
+//   tarih  : "YIL-AY-GÜNTsaat:dakika"
+//   kaynak : ana sayfada her kaynağın en yeni haberi görünür (Arena Game, PEPI: Drive, League of Pepi, PEPI Müzik, YouTube, PEPI...)
+//   tur    : "yama" (oyun güncellemesi), "duyuru", "muzik" ya da "video"
+//   madde  : yama notundaki satırlar, yoksa sil
+//   sahne  : false yazarsan ana sayfadaki büyük haberlere girmez
+// YouTube'a yüklenen yeni videolar ve iki oyunun GitHub güncellemeleri buraya yazmadan kendiliğinden çıkar.
+
+window.HABERLER = [
+{
+  id: "league-of-pepi",
+  tarih: "2026-12-25T00:54",
+  kaynak: "League of Pepi", tur: "duyuru",
+  baslik: "League of Pepi açıldı, bütün Kaan'ların buildi burada",
+  ozet: "Arena Game için rehber sitesi yayında. On karakterin buildi, yetenek sırası ve oyunda yazmayan ayrıntıları tek yerde.",
+  madde: [
+    "Karakterler: güç sıralaması, önerilen build ve kime karşı zorlandığı",
+    "İtemler: dükkândaki 26 itemin tam olarak ne yaptığı",
+    "Build yap: altı item seç, can, vuruş ve zırh hesabını gör, linkini kopyala"
+  ],
+  gorsel: "img/league.webp",
+  link: "https://badi-m.github.io/MEMO-GG/", yazi: "League of Pepi'yi aç"
+},
+{
+  id: "drive-cam-atesi",
+  tarih: "2026-12-25T00:44",
+  kaynak: "PEPI: Drive", tur: "yama",
+  baslik: "PEPI: Drive'da artık arabanın camından ateş ediliyor",
+  ozet: "Gece gelen yama yolculuğu sertleştirdi: camdan sarkıp nişan al, bulduğun hurdayı arabana kaynakla.",
+  madde: [
+    "Arabanın camından nişan alıp ateş edebilirsin",
+    "Hurda parçaları arabaya kaynaklanabiliyor",
+    "Yeni görünüm: yıpranmış boya, pas, toz, yeni paneller ve yazılar"
+  ],
+  gorsel: "img/drive.webp",
+  link: "https://yagizdas.github.io/pepi-drive/", yazi: "PEPI: Drive oyna"
+},
+{
+  id: "pepi-6-yasinda",
+  tarih: "2026-12-25T00:00",
+  kaynak: "PEPI", tur: "duyuru",
+  baslik: "PEPI 26 Aralık'ta 6 yaşına giriyor",
+  ozet: "Kanaldaki en eski video PEPI KOMİK ANLAR 1, 26 Aralık 2020'de yüklendi.",
+  video: "vSq2tWspKZo",
+  link: "https://www.youtube.com/watch?v=vSq2tWspKZo", yazi: "İlk videoyu izle"
+},
+{
+  id: "drive-24-aralik",
+  tarih: "2026-12-24T23:34",
+  kaynak: "PEPI: Drive", tur: "yama",
+  baslik: "PEPI: Drive ilk gününde yama üstüne yama aldı",
+  ozet: "Oyun çıktığı akşam boyunca güncellendi. Öne çıkanlar:",
+  madde: [
+    "Cepler, bagaj, silah, mermi ve yumruk eklendi",
+    "Karakter seçimi ve yeni ana ekran",
+    "Üstüne düşen ya da sana fırlayan şeyler can yakıyor, kendi attıkların da",
+    "Arabalar kazada gerçekten eziliyor ve daha kolay dağılıyor",
+    "Tamir çekici geldi, arkadaşını omzunda taşıyabiliyorsun",
+    "Can ve ihtiyaç göstergeleri, makineye kalan mesafe ekranda"
+  ],
+  gorsel: "img/drive-menu.webp",
+  link: "https://yagizdas.github.io/pepi-drive/", yazi: "PEPI: Drive oyna"
+},
+{
+  id: "drive-windows",
+  tarih: "2026-12-24T21:14",
+  kaynak: "PEPI: Drive", tur: "duyuru",
+  baslik: "PEPI: Drive'ın Windows sürümü çıktı",
+  ozet: "Aynı oyun kendi penceresinde açılıyor, güncellemeleri kendisi indiriyor ve tarayıcıdan oynayanlarla aynı yolculuğa girebiliyor.",
+  link: "oyunlar.html#drive", yazi: "İndirme linkine git"
+},
+{
+  id: "biraz-bok",
+  tarih: "2026-12-24T17:24",
+  kaynak: "PEPI Müzik", tur: "muzik",
+  baslik: "Müzik sitesi açıldı, yeni şarkı: Biraz Bok",
+  ozet: "PEPI'nin bütün şarkıları sözleriyle birlikte tek sitede. Listenin başında feat. Memo ile Biraz Bok var.",
+  gorsel: "img/kapak-biraz-bok.webp", kare: true,
+  link: "https://badi-m.github.io/musics-pepi/#biraz-bok", yazi: "Şarkıyı dinle"
+},
+{
+  id: "son-kalan",
+  tarih: "2026-12-24T15:11",
+  kaynak: "Son Kalan", tur: "duyuru", sahne: false,
+  baslik: "Bu akşam ne oynuyoruz kavgasını çark bitiriyor",
+  ozet: "Son Kalan yayında. Herkes oyununu yazıyor, her çevirişte biri eleniyor, son kalan oynanıyor.",
+  gorsel: "img/cark.webp",
+  link: "https://badi-m.github.io/Sona-Kalan-Bana-Kal-r/", yazi: "Çarkı aç"
+},
+{
+  id: "arena-game-online",
+  tarih: "2026-12-24T02:53",
+  kaynak: "Arena Game", tur: "yama",
+  baslik: "Arena Game yayında: online odalar 3'e 3 açılıyor",
+  ozet: "On Kaan, iki takım, yıkılacak bir Bilgi Üniversitesi. İlk gecenin yama notları:",
+  madde: [
+    "Oyun çıktı: botlara karşı ya da online odada arkadaşlarınla",
+    "Online odalar varsayılan olarak 3'e 3",
+    "Maç başlamadan kaç oyuncu, kaç bot olduğu görünüyor",
+    "Doğrudan bağlantı kurulamazsa şifreli yedek bağlantı devreye giriyor"
+  ],
+  gorsel: "img/arena.webp",
+  link: "https://yagizdas.github.io/arena_game/", yazi: "Arena Game oyna"
+}
+];
+
+// OYUN GÜNCELLEMELERİ. "son" tarihinden sonra GitHub'a gelen her güncelleme otomatik habere döner.
+// Güncellemeyi yukarıya Türkçe haber olarak yazdıysan "son" tarihini ileri al ki iki kere çıkmasın.
+window.DEPOLAR = [
+{ repo: "yagizdas/arena_game", ad: "Arena Game", son: "2026-12-23T23:53:45Z", gorsel: "img/arena-menu.webp", link: "https://yagizdas.github.io/arena_game/" },
+{ repo: "yagizdas/pepi-drive", ad: "PEPI: Drive", son: "2026-12-24T21:44:45Z", gorsel: "img/drive-menu.webp", link: "https://yagizdas.github.io/pepi-drive/" }
+];
+
+// VİDEOLAR. Yenileri kanaldan otomatik gelir, bu liste yedek ve eski videolar için.
+window.VIDEOLAR = [
+{ id: "L5JzTk5rvuI", ad: "MIX 2 | PEPİ ARŞİVLERİ", tarih: "2026-08-05", sure: "11:15", seri: "arsiv" },
+{ id: "NgNsCtAF2mk", ad: "MIX | PEPİ ARŞİVLERİ", tarih: "2026-08-04", sure: "3:51", seri: "arsiv" },
+{ id: "GLpUe8lzt24", ad: "GTA 5 | PEPİ ARŞİVLERİ PART 2", tarih: "2026-05-27", sure: "10:34", seri: "arsiv" },
+{ id: "C9VXXaPlxEA", ad: "RUST | PEPİ ARŞİVLERİ", tarih: "2025-11-12", sure: "20:51", seri: "arsiv" },
+{ id: "LIhpfG3S_gM", ad: "CS:GO | PEPİ ARŞİVLERİ", tarih: "2025-11-11", sure: "30:45", seri: "arsiv" },
+{ id: "4casyfG-Q38", ad: "GTA 5 | PEPİ ARŞİVLERİ", tarih: "2025-09-16", sure: "42:51", seri: "arsiv" },
+{ id: "kppcwxuSKyI", ad: "PEPI PEAKERS", tarih: "2025-07-27", sure: "10:19", seri: "macera" },
+{ id: "oADPk3aOMa0", ad: "PEPI PEAKERS | Official Trailer", tarih: "2025-07-01", sure: "0:43", seri: "macera" },
+{ id: "II19JfclUmo", ad: "Minecraftta Parkur Savaşları! (Olay çıktı)", tarih: "2024-07-15", sure: "9:22", seri: "macera" },
+{ id: "_7_ydQ2vQP0", ad: "EKİPLE MINECRAFT MACERA HARİTASI: #2 SÜRPRİZ SON?", tarih: "2024-06-22", sure: "20:07", seri: "macera" },
+{ id: "0ocK5lm2qQg", ad: "EKİPLE MINECRAFT MACERA HARİTASI: #1 BAŞLANGIÇ", tarih: "2024-06-16", sure: "26:19", seri: "macera" },
+{ id: "Es7zWA0vPRc", ad: "PEPI TÜRKİYE KUPASI 1. HAFTA (canlı yayın tekrarı)", tarih: "2022-08-12", sure: "1:31:07", seri: "macera" },
+{ id: "x7rK7BoxqRk", ad: "Pepi 3D | Exploring The Third Dimension", tarih: "2022-01-30", sure: "12:00", seri: "komik" },
+{ id: "5ZeIYkhv-iA", ad: "Pepi New Season Official Trailer", tarih: "2022-01-15", sure: "0:43", seri: "komik" },
+{ id: "_GRFCvXVvd0", ad: "araba flipper | the long drive", tarih: "2022-01-14", sure: "Shorts", seri: "komik" },
+{ id: "AwH-c5nGNmY", ad: "PEPI CS GO", tarih: "2021-10-07", sure: "9:04", seri: "komik" },
+{ id: "tLHt7A74_3s", ad: "PEPI BACK ? Komik Anlar", tarih: "2021-07-13", sure: "7:00", seri: "komik" },
+{ id: "0o7v5oyOQmU", ad: "PEPI GTA 5 / R6", tarih: "2021-02-14", sure: "8:29", seri: "komik" },
+{ id: "o3bNT5cqyjw", ad: "PEPI Siege 2", tarih: "2021-02-01", sure: "6:06", seri: "komik" },
+{ id: "maV2McJ8Bqo", ad: "PEPI | Siege", tarih: "2021-01-24", sure: "4:49", seri: "komik" },
+{ id: "aT6qliEH5Ek", ad: "PEPI Komik Anlar | 4", tarih: "2021-01-18", sure: "6:58", seri: "komik" },
+{ id: "1MjjcSmIJ7o", ad: "PEPI KOMİK ANLAR | 3", tarih: "2021-01-10", sure: "5:31", seri: "komik" },
+{ id: "3J14UwoOV1U", ad: "PEPI KOMİK ANLAR | 2", tarih: "2021-01-03", sure: "4:41", seri: "komik" },
+{ id: "K_Hq73-mddQ", ad: "Gta 5 PEPI MOMENTS", tarih: "2020-12-28", sure: "2:36", seri: "komik" },
+{ id: "vSq2tWspKZo", ad: "PEPI KOMİK ANLAR | 1", tarih: "2020-12-26", sure: "2:19", seri: "komik" }
+];
