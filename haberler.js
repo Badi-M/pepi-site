@@ -8,6 +8,55 @@
 
 window.HABERLER = [
 {
+  id: "arena-1-5",
+  tarih: "2026-12-25T20:06",
+  kaynak: "Arena Game", tur: "yama",
+  baslik: "Arena Game Yama 1.5: spiker geldi, karakterler kütük gibi koşmuyor",
+  ozet: "Double kill'i artık biri bağırarak sayıyor. Karakterler dizinden belinden bükülüyor, haritaların boş yerleri uçurum ve deniz oldu.",
+  madde: [
+    "Spiker: first blood, double kill, triple kill, seriler, kuleler, victory ve defeat. Sesi ayrı ayarlanıyor",
+    "Her devirmede ekranda kimin kimi devirdiği yazıyor",
+    "Koşu, vuruş ve yetenek hareketleri baştan ayarlandı",
+    "PEPI Meydanı'nın etrafı uçurum ve kemerli duvar, Yeditepe'nin etrafı deniz ve fakülteler",
+    "Duvarın arkasındaki avlu daraldı, artık taş döşeli",
+    "Eski sürümle aynı odaya girilmiyor: sayfayı Ctrl + F5 ile yenile"
+  ],
+  gorsel: "img/arena-1-5.webp",
+  link: "https://yagizdas.github.io/arena_game/", yazi: "Arena Game oyna"
+},
+{
+  id: "pepi-gg-1-5",
+  tarih: "2026-12-25T20:00",
+  kaynak: "PEPI.GG", tur: "duyuru",
+  baslik: "PEPI.GG Yama 1.5'e yetişti: bütün yetenekler yeniden yazıldı",
+  ozet: "On karakterin yeni yetenekleri ve pasifleri sayılarıyla sitede. Kaan nişancı, Ozan tank, Berkay dalıcı oldu, buildleri de ona göre.",
+  madde: [
+    "Her karakterin pasifi, yetenek sayıları, kombosu ve duruma göre itemleri yeni",
+    "Güç sıralaması yeni karakter değerleriyle oynanan 150 bot maçından",
+    "İtemler artık oyundaki resimleriyle görünüyor",
+    "Mekanikler sayfasında kötü ikiz bosslar, çalılar ve bekçi var"
+  ],
+  gorsel: "img/pepigg-1-5.webp",
+  link: "https://badi-m.github.io/MEMO-GG/", yazi: "PEPI.GG'yi aç"
+},
+{
+  id: "arena-1-4",
+  tarih: "2026-12-25T19:16",
+  kaynak: "Arena Game", tur: "yama",
+  baslik: "Arena Game Yama 1.4: karakter seçme ekranı, pasifler ve kar",
+  ozet: "Oyunun görünüşü baştan aşağı değişti, maçtan önce süreli karakter seçme ekranı geldi. Bora'nın ultisi de rakipleri birbirine düşürüyor.",
+  madde: [
+    "Lobiden sonra 40 saniyelik karakter seçme ekranı, orada PEPI şarkıları çalıyor",
+    "On karakterin hepsine birer pasif",
+    "Bora R: rakip takım mağara adamı olup 4 saniye birbirini dövüyor",
+    "Kemal R: sürüyle birlikte kendisi de atlıyor, hedef devrilirse bir daha",
+    "Barış Q: üç basış arasında kısa bir ara var, uzun bekleme kısaldı",
+    "Yeni ışık, kar, sis ve arayüz. Menüde yama notları ve fan art"
+  ],
+  gorsel: "img/arena-1-4.webp",
+  link: "https://yagizdas.github.io/arena_game/", yazi: "Arena Game oyna"
+},
+{
   id: "pepi-gg",
   tarih: "2026-12-25T05:41",
   kaynak: "PEPI.GG", tur: "duyuru",
@@ -140,7 +189,7 @@ window.HABERLER = [
 // OYUN GÜNCELLEMELERİ. "son" tarihinden sonra GitHub'a gelen her güncelleme otomatik habere döner.
 // Güncellemeyi yukarıya Türkçe haber olarak yazdıysan "son" tarihini ileri al ki iki kere çıkmasın.
 window.DEPOLAR = [
-{ repo: "yagizdas/arena_game", ad: "Arena Game", son: "2026-12-25T02:01:18Z", gorsel: "img/arena-menu.webp", link: "https://yagizdas.github.io/arena_game/" },
+{ repo: "yagizdas/arena_game", ad: "Arena Game", son: "2026-12-25T17:00:00Z", gorsel: "img/arena-secim.webp", link: "https://yagizdas.github.io/arena_game/" },
 { repo: "yagizdas/pepi-drive", ad: "PEPI: Drive", son: "2026-12-24T21:44:45Z", gorsel: "img/drive-menu.webp", link: "https://yagizdas.github.io/pepi-drive/" }
 ];
 
