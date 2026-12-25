@@ -8,6 +8,94 @@
 
 window.HABERLER = [
 {
+  id: "pepi-client",
+  tarih: "2026-12-26T02:30",
+  kaynak: "PEPI Client", tur: "duyuru",
+  baslik: "PEPI Client çıktı: bütün oyunlar tek programda",
+  ozet: "Arena Game, PEPI: Drive, Son Kalan ve PEPI.GG artık tek yerden iniyor, açılıyor ve güncelleniyor.",
+  madde: [
+    "Arena Game kendi exe'siyle kuruluyor: masaüstüne koy, client kapalıyken de aç",
+    "Exe'den kurduğun odaya arkadaşın tarayıcıdan girebiliyor",
+    "Oyunlara güncelleme gelince haber veriyor, yama notları içinde",
+    "Oynamadığın oyunu client'tan siliyorsun",
+    "Windows 10 ve 11 için, 3 MB, kurulum istemiyor"
+  ],
+  gorsel: "img/client-arena.jpg",
+  link: "https://github.com/Badi-M/pepi-client/releases/latest/download/PEPI-Client.exe", yazi: "PEPI Client'ı indir"
+},
+{
+  id: "drive-radyo",
+  tarih: "2026-12-26T01:23",
+  kaynak: "PEPI: Drive", tur: "yama",
+  baslik: "PEPI: Drive'ın radyosunda Kral FM çalıyor",
+  ozet: "Araba radyosu artık canlı yayın veriyor: Kral FM, Süper FM ve JoyTürk. Windows sürümü de kendini yenilemeye başladı.",
+  madde: [
+    "Radyoda üç canlı istasyon ve kendi ses düğmesi",
+    "Müzik, motor, hava ve diğer sesler ayrı ayrı ayarlanıyor",
+    "Yolda ilerledikçe daha yeni arabalar ve dört yeni motor çıkıyor",
+    "Esc ekranında herkesin pingi yazıyor",
+    "Windows sürümü 1.0.2: bunu bir kere kendin kur, sonrakiler oyunu kapatınca kuruluyor. Yolculuğun yerinde kalıyor"
+  ],
+  gorsel: "img/drive.webp",
+  link: "https://yagizdas.github.io/pepi-drive/", yazi: "PEPI: Drive oyna"
+},
+{
+  id: "pepi-6-yasinda",
+  tarih: "2026-12-26T00:00",
+  kaynak: "PEPI", tur: "duyuru",
+  baslik: "PEPI 6 yaşında, doğum günümüz kutlu olsun",
+  ozet: "Kanaldaki en eski video PEPI KOMİK ANLAR 1, 26 Aralık 2020'de yüklendi.",
+  video: "vSq2tWspKZo",
+  link: "https://www.youtube.com/watch?v=vSq2tWspKZo", yazi: "İlk videoyu izle"
+},
+{
+  id: "arena-1-6-1",
+  tarih: "2026-12-25T22:58",
+  kaynak: "Arena Game", tur: "yama", sahne: false,
+  baslik: "Arena Game Yama 1.6.1: online odalarda daha az gecikme",
+  ozet: "Oda yedek hatta düşse bile oyun arkada doğrudan bağlantıyı denemeye devam ediyor, kurulunca maç kesilmeden ona geçiyor.",
+  madde: [
+    "Odaya katılan oyuncunun karakteri tıklar tıklamaz yürüyor",
+    "Ping yükselince altında sebebi yazıyor",
+    "Ayarlara Grafik seçeneği geldi, zorlanan bilgisayarda oyun kendisi hafifliyor"
+  ],
+  gorsel: "img/arena-secim.webp",
+  link: "https://yagizdas.github.io/arena_game/", yazi: "Arena Game oyna"
+},
+{
+  id: "arena-1-6",
+  tarih: "2026-12-25T22:12",
+  kaynak: "Arena Game", tur: "yama",
+  baslik: "Arena Game Yama 1.6: 140 augment geldi, eve dönmek kalktı",
+  ozet: "1, 5, 11 ve 14. seviyede üç karttan birini seçiyorsun. Sınıfların adı Dumb Ass, Normal Ass ve Smart Ass.",
+  madde: [
+    "100 augment herkese açık, 40 tanesi karakterlerin kendi yeteneklerine özel. Her kartı bir kere değiştirebiliyorsun",
+    "Dükkân maç başında ve her ölünce açılıyor. Koridora can dolduran çaylar kondu",
+    "Bütün vuruş ve yetenek sesleri baştan yapıldı",
+    "Menüde profil ve arkadaş listesi: arkadaşını tek tıkla odana çağırıyorsun",
+    "Statların altta solda duruyor, C'ye basınca kalanı da çıkıyor",
+    "Barış, Berkay, Bora, Kemal ve İkiz güçlendi. Emre, Kaan, Cihan ve Ozan biraz zayıfladı"
+  ],
+  gorsel: "img/arena-1-6.webp",
+  link: "https://yagizdas.github.io/arena_game/", yazi: "Arena Game oyna"
+},
+{
+  id: "drive-alti-kisi",
+  tarih: "2026-12-25T20:07",
+  kaynak: "PEPI: Drive", tur: "yama",
+  baslik: "PEPI: Drive'da altı kişi tek arabaya biniyor",
+  ozet: "Koltuk yetmeyen tavana, kaputa, bagaja ya da kasaya oturuyor. Yolun kenarına da adresli kargo ve yan yollar geldi.",
+  madde: [
+    "Kargo iple bağlanıyor, sert kazada ip kopuyor",
+    "Kargoların teslim adresi var: ilerideki depo, bir bina ya da köprü altı",
+    "Yan yollar kumar: yarısı çıkmaz",
+    "Yolda goril ve rakip arabalar çıkabiliyor, artık tekme de var",
+    "V arabayı dışarıdan gösteriyor, P silecekleri açıyor, korna N'ye geçti"
+  ],
+  gorsel: "img/drive-menu.webp",
+  link: "https://yagizdas.github.io/pepi-drive/", yazi: "PEPI: Drive oyna"
+},
+{
   id: "arena-1-5",
   tarih: "2026-12-25T20:06",
   kaynak: "Arena Game", tur: "yama",
@@ -118,15 +206,6 @@ window.HABERLER = [
   link: "https://yagizdas.github.io/pepi-drive/", yazi: "PEPI: Drive oyna"
 },
 {
-  id: "pepi-6-yasinda",
-  tarih: "2026-12-25T00:00",
-  kaynak: "PEPI", tur: "duyuru",
-  baslik: "PEPI 26 Aralık'ta 6 yaşına giriyor",
-  ozet: "Kanaldaki en eski video PEPI KOMİK ANLAR 1, 26 Aralık 2020'de yüklendi.",
-  video: "vSq2tWspKZo",
-  link: "https://www.youtube.com/watch?v=vSq2tWspKZo", yazi: "İlk videoyu izle"
-},
-{
   id: "drive-24-aralik",
   tarih: "2026-12-24T23:34",
   kaynak: "PEPI: Drive", tur: "yama",
@@ -189,8 +268,8 @@ window.HABERLER = [
 // OYUN GÜNCELLEMELERİ. "son" tarihinden sonra GitHub'a gelen her güncelleme otomatik habere döner.
 // Güncellemeyi yukarıya Türkçe haber olarak yazdıysan "son" tarihini ileri al ki iki kere çıkmasın.
 window.DEPOLAR = [
-{ repo: "yagizdas/arena_game", ad: "Arena Game", son: "2026-12-25T17:00:00Z", gorsel: "img/arena-secim.webp", link: "https://yagizdas.github.io/arena_game/" },
-{ repo: "yagizdas/pepi-drive", ad: "PEPI: Drive", son: "2026-12-24T21:44:45Z", gorsel: "img/drive-menu.webp", link: "https://yagizdas.github.io/pepi-drive/" }
+{ repo: "yagizdas/arena_game", ad: "Arena Game", son: "2026-12-25T21:51:00Z", gorsel: "img/arena-secim.webp", link: "https://yagizdas.github.io/arena_game/" },
+{ repo: "yagizdas/pepi-drive", ad: "PEPI: Drive", son: "2026-12-25T22:24:00Z", gorsel: "img/drive-menu.webp", link: "https://yagizdas.github.io/pepi-drive/" }
 ];
 
 // VİDEOLAR. Yenileri kanaldan otomatik gelir, bu liste yedek ve eski videolar için.

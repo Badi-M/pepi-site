@@ -64,6 +64,22 @@ p{text-wrap:pretty;max-width:62ch}
 @keyframes ucus{from{transform:translate(-8vw,6vh)}40%{transform:translate(42vw,-1vh)}to{transform:translate(108vw,-7vh)}}
 @keyframes kanat{from{transform:scaleY(1.15)}to{transform:scaleY(-.45)}}
 
+/* PEPI Client: afişte sağdaki koyu bulutların üstünde, sonra kendi bölümünde */
+.client-afis{position:absolute;inset:auto 0 9%;z-index:3;display:flex;justify-content:flex-end;pointer-events:none}
+.client-afis>div{position:relative;width:min(25vw,340px);pointer-events:auto}
+.client-afis>div::before{content:"";position:absolute;z-index:-1;inset:-34% -40% -30% -46%;background:radial-gradient(closest-side,#4a2574 35%,#4a257400);opacity:.92}
+.client-afis h2{font-size:clamp(24px,2.7vw,40px)}
+.client-afis p{font-size:clamp(17px,1.5vw,21px);line-height:1.35;margin:8px 0 14px}
+.client-afis .dugme{font-size:clamp(19px,1.8vw,26px);padding:.7em 1.15em .75em;white-space:nowrap}
+.client-afis small{display:block;margin-top:8px;font-size:16px;color:var(--sis)}
+.client{padding-top:clamp(34px,5vw,64px);scroll-margin-top:0}
+.client .ic{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:28px clamp(28px,4.4vw,64px);align-items:center}
+.client .res{-webkit-mask:var(--k1) 0 0/100% 100%;mask:var(--k1) 0 0/100% 100%}
+.client .res img{width:100%;height:auto}
+.client .giris{margin-top:12px}.client .oz{margin:16px 0 22px}
+.not{font-size:17px;color:var(--sis);margin-top:14px}
+.hepsi{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin-bottom:clamp(36px,5vw,64px)}
+
 /* kayan haber şeridi */
 .serit{background:var(--gunes);color:var(--murekkep);display:flex;align-items:stretch;overflow:hidden;font-weight:800;position:relative;z-index:2}
 .serit strong{flex:none;font:400 18px/1 var(--baslik);background:var(--murekkep);color:#fff;padding:16px 24px 15px max(20px,calc((100vw - 1240px)/2));display:flex;align-items:center}
@@ -203,7 +219,8 @@ footer ul{display:flex;flex-wrap:wrap;gap:6px 24px}
 footer img{height:44px;display:inline-block}footer .im{display:flex;gap:5px}
 
 @media(max-width:900px){
- .sahne,.tv,.muzik,.oyun,.ters .oyun{grid-template-columns:minmax(0,1fr)}.ters .oyun>:first-child{order:0}
+ .client-afis{display:none}
+ .client .ic,.sahne,.tv,.muzik,.oyun,.ters .oyun{grid-template-columns:minmax(0,1fr)}.ters .oyun>:first-child{order:0}
  .dortlu,.vitrin{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:600px){
