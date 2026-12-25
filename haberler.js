@@ -1,6 +1,6 @@
 // HABER LİSTESİ. Yeni haber eklemek için bir { ... }, bloğunu kopyala, en üste yapıştır, içini değiştir.
 //   tarih  : "YIL-AY-GÜNTsaat:dakika"
-//   kaynak : ana sayfada her kaynağın en yeni haberi görünür (Arena Game, PEPI: Drive, League of Pepi, PEPI Müzik, YouTube, PEPI...)
+//   kaynak : ana sayfada her kaynağın en yeni haberi görünür (Arena Game, PEPI: Drive, PEPI.GG, PEPI Müzik, YouTube, PEPI...)
 //   tur    : "yama" (oyun güncellemesi), "duyuru", "muzik" ya da "video"
 //   madde  : yama notundaki satırlar, yoksa sil
 //   sahne  : false yazarsan ana sayfadaki büyük haberlere girmez
@@ -8,9 +8,42 @@
 
 window.HABERLER = [
 {
+  id: "pepi-gg",
+  tarih: "2026-12-25T05:41",
+  kaynak: "PEPI.GG", tur: "duyuru",
+  baslik: "League of Pepi artık PEPI.GG, on yeni karakterin buildi hazır",
+  ozet: "Arena Game baştan değişti, rehber de değişti. Barış'tan İkiz'e herkesin buildi, yetenek sırası ve kime karşı zorlandığı yeni sürümle yeniden çıkarıldı.",
+  madde: [
+    "On karakterin bütün yetenekleri, ulti açıkken gelenler dahil, sayılarıyla yazıldı",
+    "26 item yeni adlarıyla dizildi, kimin alması gerektiği güncellendi",
+    "Beş bossun buff'ları ve kampüsün kuralları Mekanikler sayfasında",
+    "Eski link aynen çalışıyor"
+  ],
+  gorsel: "img/pepigg.webp",
+  link: "https://badi-m.github.io/MEMO-GG/", yazi: "PEPI.GG'yi aç"
+},
+{
+  id: "arena-yeni-karakterler",
+  tarih: "2026-12-25T05:01",
+  kaynak: "Arena Game", tur: "yama",
+  baslik: "Arena Game'de Kaan'lar gitti, artık karakterler biziz",
+  ozet: "On yeni karakter, Yeditepe kampüsü, rastgele gelen beş boss ve arkada PEPI şarkıları. Gecenin yama notları:",
+  madde: [
+    "Barış, Berkay, Bora, Cihan, Emre, Kaan, Kemal, Mehmet, Ozan ve İkiz kendi modelleri ve yetenekleriyle geldi",
+    "Bora kafasını söküp yuvarlıyor, ultisi bütün rakipleri 5 saniye mağara adamı yapıyor",
+    "Barış'ın Q'su üç kere üst üste basılıyor, Berkay öfke barı dolunca ayağa kalkıyor",
+    "Yeni harita: fakülteleri, avlusu ve kulüp stantlarıyla Yeditepe kampüsü",
+    "Beş boss: Kaan'ı Yuttum, Playlist Kaseti, Neon Robot, Zevgi Plağı ve Okyanus Burger. Hangisinin geleceği her seferinde değişiyor",
+    "Seviye atlamak yaklaşık %19 hızlandı, botlar biraz kolaylaştı",
+    "Eski sürümle aynı odaya girilmiyor: sayfayı Ctrl + F5 ile yenile"
+  ],
+  gorsel: "img/arena.webp",
+  link: "https://yagizdas.github.io/arena_game/", yazi: "Arena Game oyna"
+},
+{
   id: "league-of-pepi",
   tarih: "2026-12-25T00:54",
-  kaynak: "League of Pepi", tur: "duyuru",
+  kaynak: "PEPI.GG", tur: "duyuru",
   baslik: "League of Pepi açıldı, bütün Kaan'ların buildi burada",
   ozet: "Arena Game için rehber sitesi yayında. On karakterin buildi, yetenek sırası ve oyunda yazmayan ayrıntıları tek yerde.",
   madde: [
@@ -18,8 +51,8 @@ window.HABERLER = [
     "İtemler: dükkândaki 26 itemin tam olarak ne yaptığı",
     "Build yap: altı item seç, can, vuruş ve zırh hesabını gör, linkini kopyala"
   ],
-  gorsel: "img/league.webp",
-  link: "https://badi-m.github.io/MEMO-GG/", yazi: "League of Pepi'yi aç"
+  gorsel: "img/league-ilk.webp",
+  link: "https://badi-m.github.io/MEMO-GG/", yazi: "PEPI.GG'yi aç"
 },
 {
   id: "drive-cam-atesi",
@@ -99,7 +132,7 @@ window.HABERLER = [
     "Maç başlamadan kaç oyuncu, kaç bot olduğu görünüyor",
     "Doğrudan bağlantı kurulamazsa şifreli yedek bağlantı devreye giriyor"
   ],
-  gorsel: "img/arena.webp",
+  gorsel: "img/arena-ilk.webp",
   link: "https://yagizdas.github.io/arena_game/", yazi: "Arena Game oyna"
 }
 ];
@@ -107,7 +140,7 @@ window.HABERLER = [
 // OYUN GÜNCELLEMELERİ. "son" tarihinden sonra GitHub'a gelen her güncelleme otomatik habere döner.
 // Güncellemeyi yukarıya Türkçe haber olarak yazdıysan "son" tarihini ileri al ki iki kere çıkmasın.
 window.DEPOLAR = [
-{ repo: "yagizdas/arena_game", ad: "Arena Game", son: "2026-12-23T23:53:45Z", gorsel: "img/arena-menu.webp", link: "https://yagizdas.github.io/arena_game/" },
+{ repo: "yagizdas/arena_game", ad: "Arena Game", son: "2026-12-25T02:01:18Z", gorsel: "img/arena-menu.webp", link: "https://yagizdas.github.io/arena_game/" },
 { repo: "yagizdas/pepi-drive", ad: "PEPI: Drive", son: "2026-12-24T21:44:45Z", gorsel: "img/drive-menu.webp", link: "https://yagizdas.github.io/pepi-drive/" }
 ];
 
