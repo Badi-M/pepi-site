@@ -82,6 +82,7 @@ const depodan = async d => {
   for (const c of j) {
     const t = c.commit?.committer?.date;
     if (!t || new Date(t) <= new Date(d.son)) continue;
+    if (/^(add files via upload|initial commit|(create|update|delete|rename) \S+$)/i.test(c.commit.message)) continue; // GitHub'ın kendi yazdığı başlıklar haber değil
     const g = new Date(t).toLocaleDateString("sv-SE");
     (gunler[g] ||= { t, m: [] }).m.push(c.commit.message.split("\n")[0]);
   }

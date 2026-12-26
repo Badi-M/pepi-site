@@ -14,7 +14,7 @@ Repoya başka isim verirsen site yine çalışır. Sadece link paylaşınca çı
 ## Kendiliğinden güncellenenler
 
 - **YouTube:** Kanala yüklenen yeni video ana sayfaya, haberlere ve YouTube sayfasına kendisi gelir.
-- **Yama notları:** Arena Game ve PEPI: Drive GitHub'da güncellenince haber olur. Notlar yapımcının yazdığı dilde, çoğu zaman İngilizce görünür.
+- **Yama notları:** Arena Game, PMW ve PEPI: Drive GitHub'da güncellenince haber olur. "Add files via upload" gibi hazır başlıklar gösterilmez, yüklerken ne değiştiğini yaz. Notlar yapımcının yazdığı dilde, çoğu zaman İngilizce görünür.
 - **Müzik:** Ana sayfadaki kapaklar müzik sitesinin `sarkilar.js` listesinden gelir.
 
 Yeni bilgi en geç yarım saatte görünür. Bağlantı kurulamazsa `haberler.js` içindeki liste gösterilir.

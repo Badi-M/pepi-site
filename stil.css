@@ -131,6 +131,7 @@ p{text-wrap:pretty;max-width:62ch}
 .bolum.b::before{-webkit-mask-image:var(--b1);mask-image:var(--b1)}
 .koyu{--z:var(--koyu)}.gece{--z:var(--gece)}.mor{--z:#4a2574}
 .dortlu{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 24px}
+.besli{grid-template-columns:repeat(5,minmax(0,1fr));column-gap:20px}
 .kutu{text-decoration:none;display:block}
 .kutu .res{aspect-ratio:4/3;overflow:hidden;-webkit-mask:var(--k1) 0 0/100% 100%;mask:var(--k1) 0 0/100% 100%}
 .kutu:nth-child(even) .res{-webkit-mask-image:var(--k2);mask-image:var(--k2)}
@@ -222,6 +223,7 @@ footer img{height:44px;display:inline-block}footer .im{display:flex;gap:5px}
  .client-afis{display:none}
  .client .ic,.sahne,.tv,.muzik,.oyun,.ters .oyun{grid-template-columns:minmax(0,1fr)}.ters .oyun>:first-child{order:0}
  .dortlu,.vitrin{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .besli>:first-child{grid-column:1/-1}.besli>:first-child .res{aspect-ratio:16/9}
 }
 @media(max-width:600px){
  body{font-size:18px}

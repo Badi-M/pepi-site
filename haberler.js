@@ -4,9 +4,25 @@
 //   tur    : "yama" (oyun güncellemesi), "duyuru", "muzik" ya da "video"
 //   madde  : yama notundaki satırlar, yoksa sil
 //   sahne  : false yazarsan ana sayfadaki büyük haberlere girmez
-// YouTube'a yüklenen yeni videolar ve iki oyunun GitHub güncellemeleri buraya yazmadan kendiliğinden çıkar.
+// YouTube'a yüklenen yeni videolar ve oyunların GitHub güncellemeleri buraya yazmadan kendiliğinden çıkar.
 
 window.HABERLER = [
+{
+  id: "pmw",
+  tarih: "2026-12-27T01:43",
+  kaynak: "PMW", tur: "duyuru",
+  baslik: "Yeni oyun: PMW, Pepi Multiversal Warfare",
+  ozet: "Mahallede geçen hızlı ve saçma bir FPS. İndirmeden tarayıcıda açılıyor, PEPI Client'ta da var.",
+  madde: [
+    "Botlara karşı tek başına ya da oda kurup linki atarak sekiz kişiye kadar arkadaşlarınla",
+    "Sekiz mod: Herkes Tek, Takım Savaşı, Bayrak Kapmaca, Silah Yarışı ve dahası",
+    "Yedi harita, dört bot seviyesi",
+    "Otuz özel silah: ışın kılıcı, yerçekimi silahı, titan...",
+    "Odaya linkten giriliyor: client'tan oynayanla tarayıcıdan oynayan aynı maçta"
+  ],
+  gorsel: "img/pmw.webp",
+  link: "https://badi-m.github.io/PEPI-MULTIVERSAL-WARFARE/", yazi: "PMW oyna"
+},
 {
   id: "pepi-client",
   tarih: "2026-12-26T02:30",
@@ -268,6 +284,7 @@ window.HABERLER = [
 // OYUN GÜNCELLEMELERİ. "son" tarihinden sonra GitHub'a gelen her güncelleme otomatik habere döner.
 // Güncellemeyi yukarıya Türkçe haber olarak yazdıysan "son" tarihini ileri al ki iki kere çıkmasın.
 window.DEPOLAR = [
+{ repo: "Badi-M/PEPI-MULTIVERSAL-WARFARE", ad: "PMW", son: "2026-12-26T22:53:00Z", gorsel: "img/pmw-mac.webp", link: "https://badi-m.github.io/PEPI-MULTIVERSAL-WARFARE/" },
 { repo: "yagizdas/arena_game", ad: "Arena Game", son: "2026-12-25T21:51:00Z", gorsel: "img/arena-secim.webp", link: "https://yagizdas.github.io/arena_game/" },
 { repo: "yagizdas/pepi-drive", ad: "PEPI: Drive", son: "2026-12-25T22:24:00Z", gorsel: "img/drive-menu.webp", link: "https://yagizdas.github.io/pepi-drive/" }
 ];
