@@ -217,7 +217,7 @@ window.HABERLER = [
     "Üstüne düşen ya da sana fırlayan şeyler can yakıyor, kendi attıkların da",
     "Arabalar kazada gerçekten eziliyor ve daha kolay dağılıyor",
     "Tamir çekici geldi, arkadaşını omzunda taşıyabiliyorsun",
-    "Can ve ihtiyaç göstergeleri, makineye kalan mesafe ekranda"
+    "Can ve ihtiyaç göstergeleri ekranda"
   ],
   gorsel: "img/drive-menu.webp",
   link: "https://yagizdas.github.io/pepi-drive/", yazi: "PEPI: Drive oyna"

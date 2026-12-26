@@ -60,6 +60,22 @@ const kanaldan = async () => {
   videolar = [...yeni, ...videolar].sort((a, b) => tarihOku(b.tarih) - tarihOku(a.tarih));
   return yeni.length;
 };
+/* PEPI: Drive'ın commit başlıkları olduğu gibi gösterilmez, oyunun sonunu ele veriyorlar. Her başlık genel bir cümleye çevrilir, aynı cümle bir günde bir kere yazılır. */
+const DRIVE_SON = /ending|machine|bomb|\bwell\b|limbo|nuke|colossus|out there|\bloop\b|death|search light/i, DRIVE_GEC = /^merge\b|skill|readme|copyright|source|credits/i;
+const DRIVE_NOT = [
+  [/\bcars?\b|engine|wiper|\bgear\b|weld|crash/i, "New cars and car updates"], [/casino|shop|hospital|depot|side road|places?\b/i, "New places along the road"],
+  [/radio|sound|music|volume/i, "Better sounds and radio"], [/friends?\b|players?\b|\bsix\b|\bping\b/i, "Better multiplayer"], [/cargo|ropes?\b/i, "New cargo"],
+  [/fight|shoot|guns?\b|kick|creature|gorilla/i, "Fighting and creature updates"], [/\blook\b|frames|fps|light|paint/i, "Better looks and performance"], [/menu|screen|character/i, "Menu updates"]
+];
+const driveNotlari = l => {
+  const s = new Set();
+  for (const y of l) {
+    if (DRIVE_GEC.test(y)) continue;
+    if (DRIVE_SON.test(y)) { s.add(/\bending\b/i.test(y) ? "New ending" : "Ending reworked"); continue; }
+    const b = DRIVE_NOT.filter(([r]) => r.test(y)); if (b.length) b.forEach(([, m]) => s.add(m)); else s.add("Small fixes");
+  }
+  return [...s];
+};
 const depodan = async d => {
   const j = await getir("pepi-" + d.repo, `https://api.github.com/repos/${d.repo}/commits?per_page=30`);
   const gunler = {};
@@ -69,7 +85,8 @@ const depodan = async d => {
     const g = new Date(t).toLocaleDateString("sv-SE");
     (gunler[g] ||= { t, m: [] }).m.push(c.commit.message.split("\n")[0]);
   }
-  for (const [g, { t, m }] of Object.entries(gunler)) canli.push({
+  for (const g of Object.values(gunler)) if (d.repo === "yagizdas/pepi-drive") g.m = driveNotlari(g.m);
+  for (const [g, { t, m }] of Object.entries(gunler)) if (m.length) canli.push({
     id: d.repo.split("/")[1] + "-" + g, tarih: t, kaynak: d.ad, tur: "yama", baslik: `${d.ad} güncellendi`,
     ozet: "Yapımcının notları:", madde: m, gorsel: d.gorsel, link: d.link, yazi: `${d.ad} oyna`
   });
