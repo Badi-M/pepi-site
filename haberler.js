@@ -15,8 +15,8 @@ window.HABERLER = [
   ozet: "Mahallede geçen hızlı ve saçma bir FPS. İndirmeden tarayıcıda açılıyor, PEPI Client'ta da var.",
   madde: [
     "Botlara karşı tek başına ya da oda kurup linki atarak sekiz kişiye kadar arkadaşlarınla",
-    "Sekiz mod: Herkes Tek, Takım Savaşı, Bayrak Kapmaca, Silah Yarışı ve dahası",
-    "Yedi harita, dört bot seviyesi",
+    "On mod: Herkes Tek, Takım Savaşı, Bayrak Kapmaca, Kaos Parkuru, Karambit Surf ve dahası",
+    "Dokuz harita, dört bot seviyesi",
     "Otuz özel silah: ışın kılıcı, yerçekimi silahı, titan...",
     "Odaya linkten giriliyor: client'tan oynayanla tarayıcıdan oynayan aynı maçta"
   ],
