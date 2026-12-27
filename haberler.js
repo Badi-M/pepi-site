@@ -16,8 +16,9 @@ window.HABERLER = [
   madde: [
     "Botlara karşı tek başına ya da oda kurup linki atarak sekiz kişiye kadar arkadaşlarınla",
     "On mod: Herkes Tek, Takım Savaşı, Bayrak Kapmaca, Kaos Parkuru, Karambit Surf ve dahası",
-    "Dokuz harita, dört bot seviyesi",
+    "On harita, dört bot seviyesi",
     "Otuz özel silah: ışın kılıcı, yerçekimi silahı, titan...",
+    "Arkadaş listesi: açık olanı maçın ortasında bile çağır",
     "Odaya linkten giriliyor: client'tan oynayanla tarayıcıdan oynayan aynı maçta"
   ],
   gorsel: "img/pmw.webp",
