@@ -14,7 +14,7 @@ window.HABERLER = [
   baslik: "PMW'ye Pepi Royale ve Bomba modu geldi",
   ozet: "24 kişi uçan limuzinden Pepi Adası'na atlıyor, son kalan kazanıyor. Bomba modunda ise turlar, alışveriş ve rütbe var.",
   madde: [
-    "Pepi Royale: 19 bölgeli ada, sandıklar, kalkan için ayran, daralan fırtına",
+    "Pepi Royale: 23 bölgeli ada, sandıklar, kalkan için ayran, daralan fırtına",
     "Bomba: 4'e 4, bombayı kur ya da çöz, 6 tur alan kazanır",
     "Yeni silahlar: AK47 ve kendi kilitlenen akıllı tabanca",
     "Çılgın Silah Yarışı: oyundaki bütün silahlar sırayla"
