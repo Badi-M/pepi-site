@@ -8,6 +8,22 @@
 
 window.HABERLER = [
 {
+  id: "pmw-ac130",
+  tarih: "2026-12-28T22:30",
+  kaynak: "PMW", tur: "duyuru",
+  baslik: "PMW'ye AC-130, polis ve iki yeni harita geldi",
+  ozet: "Uçaktan haritayı döv, rakibini polise ihbar et ya da fotoğrafını çekip yok et. Arkadaşlarla oynarken olan takılmalar da düzeldi.",
+  madde: [
+    "Beş yeni silah: AC-130, ihbar telefonu, fotoğraf makinesi, metal sopa ve dans bombası",
+    "Büyük haritalar: Tozlu Yokuş ve Antika",
+    "Takım Savaşı haritaları küçük, orta ve büyük diye ayrıldı",
+    "Bomba modunda botlar takım hâlinde oynuyor, yerde özel silahlar var",
+    "Çevrimiçi oyun daha akıcı"
+  ],
+  gorsel: "img/pmw.webp",
+  link: "https://badi-m.github.io/PEPI-MULTIVERSAL-WARFARE/", yazi: "PMW oyna"
+},
+{
   id: "pmw-royale",
   tarih: "2026-12-28T22:00",
   kaynak: "PMW", tur: "duyuru",
