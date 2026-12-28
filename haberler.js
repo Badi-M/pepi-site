@@ -8,6 +8,21 @@
 
 window.HABERLER = [
 {
+  id: "pmw-royale",
+  tarih: "2026-12-28T22:00",
+  kaynak: "PMW", tur: "duyuru",
+  baslik: "PMW'ye Pepi Royale ve Bomba modu geldi",
+  ozet: "24 kişi uçan limuzinden Pepi Adası'na atlıyor, son kalan kazanıyor. Bomba modunda ise turlar, alışveriş ve rütbe var.",
+  madde: [
+    "Pepi Royale: 19 bölgeli ada, sandıklar, kalkan için ayran, daralan fırtına",
+    "Bomba: 4'e 4, bombayı kur ya da çöz, 6 tur alan kazanır",
+    "Yeni silahlar: AK47 ve kendi kilitlenen akıllı tabanca",
+    "Çılgın Silah Yarışı: oyundaki bütün silahlar sırayla"
+  ],
+  gorsel: "img/pmw.webp",
+  link: "https://badi-m.github.io/PEPI-MULTIVERSAL-WARFARE/", yazi: "PMW oyna"
+},
+{
   id: "pmw",
   tarih: "2026-12-27T01:43",
   kaynak: "PMW", tur: "duyuru",
