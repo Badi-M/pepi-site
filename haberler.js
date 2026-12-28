@@ -9,7 +9,7 @@
 window.HABERLER = [
 {
   id: "pmw-ac130",
-  tarih: "2026-12-28T22:30",
+  tarih: "2026-12-28T22:05",
   kaynak: "PMW", tur: "duyuru",
   baslik: "PMW'ye AC-130, polis ve iki yeni harita geldi",
   ozet: "Uçaktan haritayı döv, rakibini polise ihbar et ya da fotoğrafını çekip yok et. Arkadaşlarla oynarken olan takılmalar da düzeldi.",
