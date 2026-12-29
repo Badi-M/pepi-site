@@ -8,6 +8,22 @@
 
 window.HABERLER = [
 {
+  id: "pmw-zombi",
+  tarih: "2026-12-29T03:04",
+  kaynak: "PMW", tur: "duyuru",
+  baslik: "PMW'ye Zombi, Katil Kim ve Saklambaç geldi",
+  ozet: "Hep birlikte zombi turlarına dayan, aranızdaki katili bul ya da ağaç olup saklan. Skinini de artık başka oyunculara satabilirsin.",
+  madde: [
+    "Zombi: duvardan silah al, kapı aç, şans kutusunu dene, düşen arkadaşını kaldır",
+    "Katil Kim: bir katil, bir şerif, gerisi masum",
+    "Saklambaç: eşya olup saklan, avcılar beklerken Pepris oynasın",
+    "Üç yeni harita: Pepi Palas, Gıcırtı Köşkü ve Lanetli Hal",
+    "Oyuncu pazarı, breakdance düellosu, altın bıçak ve maç sonunda harita oylaması"
+  ],
+  gorsel: "img/pmw.webp",
+  link: "https://badi-m.github.io/PEPI-MULTIVERSAL-WARFARE/", yazi: "PMW oyna"
+},
+{
   id: "pmw-ac130",
   tarih: "2026-12-28T22:05",
   kaynak: "PMW", tur: "duyuru",
