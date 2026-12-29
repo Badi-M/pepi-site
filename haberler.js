@@ -8,6 +8,22 @@
 
 window.HABERLER = [
 {
+  id: "pmw-kilic",
+  tarih: "2026-12-29T05:37",
+  kaynak: "PMW", tur: "duyuru",
+  baslik: "PMW'ye Kılıç Meydanı ve Dönen Küp geldi",
+  ozet: "Kılıcı farenle kendin savur, altı yüzünde de yürünen dönen bir küpün üstünde savaş. Ölümler de artık silaha göre değişiyor.",
+  madde: [
+    "Kılıç Meydanı: beş ortaçağ silahı, düşen zırhlar, kopan kollar",
+    "Dönen Küp: kenardan atla, yer çekimi seni öbür yüze çeksin",
+    "Zombi: tekmeyle yere ser, uzuvlarını kopar, bossa dikkat et",
+    "Saklambaç: baktığın eşyayı kopyala, araba ya da dinozor bile olabilirsin",
+    "Zombi, Katil Kim, Saklambaç ve Kılıç Meydanı botsuz da oynanıyor"
+  ],
+  gorsel: "img/pmw.webp",
+  link: "https://badi-m.github.io/PEPI-MULTIVERSAL-WARFARE/", yazi: "PMW oyna"
+},
+{
   id: "pmw-zombi",
   tarih: "2026-12-29T03:04",
   kaynak: "PMW", tur: "duyuru",
