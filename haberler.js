@@ -8,6 +8,23 @@
 
 window.HABERLER = [
 {
+  id: "pmw-cthulhu",
+  tarih: "2026-12-30T22:00",
+  kaynak: "PMW", tur: "duyuru",
+  baslik: "PMW'ye Cthulhu, on yeni silah ve Pepitraz geldi",
+  ozet: "Sislerin içinden Cthulhu'yu çağır, minyonlarını strateji oyunu gibi yönet. Online bağlantı da yenilendi: düşersen oyun seni kendisi geri bağlıyor.",
+  madde: [
+    "Yeni en üst silah seviyesi: P.E.P.I.",
+    "Dart maymunu, taret, futbol topu, güdümlü füze, topçu atışı, Koca Baba zırhı ve dahası",
+    "Pepi Royale: büyüyen ada ve küçük hapishane adası Pepitraz",
+    "Katil Kim: katil artık yakaladığını yiyen bir yaratık",
+    "AC-130 yerden görünüyor, akıllı tabanca on kişiye kadar kilitleniyor",
+    "Yeni menü müziği geldi, oyuncu pazarı kalktı"
+  ],
+  gorsel: "img/pmw.webp",
+  link: "https://badi-m.github.io/PEPI-MULTIVERSAL-WARFARE/", yazi: "PMW oyna"
+},
+{
   id: "pmw-kilic",
   tarih: "2026-12-29T05:37",
   kaynak: "PMW", tur: "duyuru",
