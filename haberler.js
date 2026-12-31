@@ -11,11 +11,11 @@ window.HABERLER = [
   id: "pmw-genkar",
   tarih: "2026-12-31T17:21",
   kaynak: "PMW", tur: "duyuru",
-  baslik: "PMW'ye Dr. Pepi ve Genkâr geldi",
-  ozet: "Kızıl gökten inen Dr. Pepi rakibini tek eliyle kaldırıyor, uzaylı Genkâr ise vurduğunu tuhaf yaratıklara çeviriyor. İkisi de P.E.P.I. seviyesinde.",
+  baslik: "PMW'ye Dr. Pepi ve Pe geldi",
+  ozet: "Kızıl gökten inen Dr. Pepi rakibini tek eliyle kaldırıyor, uzaylı Pe ise vurduğunu tuhaf yaratıklara çeviriyor. İkisi de P.E.P.I. seviyesinde.",
   madde: [
     "Dr. Pepi: yakala, fırlat, diz çöktür, ışın, dört robot muhafız ve taht",
-    "Genkâr: DNA ekranından kafa, bacak, ek ve boy seç, 375 farklı yaratık yap; birbirlerine dalıp patlıyorlar",
+    "Pe: DNA ekranından kafa, bacak, ek ve boy seç, 375 farklı yaratık yap; birbirlerine dalıp patlıyorlar",
     "P.E.P.I. silahları artık maçların yarısında ve yalnızca bir tane çıkıyor",
     "Pepi Royale cilalandı, arkadaşla haritaya girmek hızlandı",
     "Dönen Küp'te silahlar çıkıyor, ana silahların modelleri yenilendi"
