@@ -8,6 +8,23 @@
 
 window.HABERLER = [
 {
+  id: "pmw-harita-123",
+  tarih: "2027-01-01T21:34",
+  kaynak: "PMW", tur: "duyuru",
+  baslik: "PMW'nin bütün haritaları yenilendi",
+  ozet: "Binalar, eşyalar ve zeminler baştan yapıldı. Kor kılıç artık savurduğun yönden ikiye bölüyor.",
+  madde: [
+    "Mahalleden Pepi Royale adasına kadar bütün haritalar yeniden modellendi",
+    "Kor kılıç rakibi fareyi savurduğun eksenden ikiye bölüyor",
+    "Ayarlara FOV ve silah FOV eklendi, modlar gruplara ayrıldı",
+    "Taret, bomba, sandık ve kargo yeni modellerle geldi",
+    "Takılan sesler, kapıya gelen merdivenler ve büyük adaya ikinci kez girememe düzeltildi",
+    "Online oynamak için herkesin 12.3.0'a geçmesi gerekiyor"
+  ],
+  gorsel: "img/pmw.webp",
+  link: "https://badi-m.github.io/PEPI-MULTIVERSAL-WARFARE/", yazi: "PMW oyna"
+},
+{
   id: "pmw-silah-122",
   tarih: "2027-01-01T18:40",
   kaynak: "PMW", tur: "duyuru",
