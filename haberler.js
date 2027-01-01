@@ -8,6 +8,23 @@
 
 window.HABERLER = [
 {
+  id: "pmw-dev-124",
+  tarih: "2027-01-01T22:09",
+  kaynak: "PMW", tur: "duyuru",
+  baslik: "PMW'de devler yenilendi",
+  ozet: "Titan, Dr. Pepi, Pe ve Cthulhu baştan modellendi. Cthulhu ve Pe artık kendi müziğiyle geliyor.",
+  madde: [
+    "Titan, Dr. Pepi ve robotları, Pe ve yaratıkları, Cthulhu ve askerleri yeni modellerle geldi",
+    "Maç kurarken kazanmak için gereken leş sayısını seçebiliyorsun",
+    "Silahlar nadirliğine göre çıkıyor, Pepino maçta en fazla 2-3 tane",
+    "Kor kılıç kestiğin yöne doğru savruluyor, taret daha yavaş sıkıyor",
+    "Katil Kim'de bıçak geri döndü: sol tık saplar, sağ tık fırlatır",
+    "Online oynamak için herkesin 12.4.0'a geçmesi gerekiyor"
+  ],
+  gorsel: "img/pmw.webp",
+  link: "https://badi-m.github.io/PEPI-MULTIVERSAL-WARFARE/", yazi: "PMW oyna"
+},
+{
   id: "pmw-harita-123",
   tarih: "2027-01-01T21:34",
   kaynak: "PMW", tur: "duyuru",
