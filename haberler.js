@@ -8,6 +8,21 @@
 
 window.HABERLER = [
 {
+  id: "pmw-sis",
+  tarih: "2027-01-01T17:11",
+  kaynak: "PMW", tur: "duyuru",
+  baslik: "Katil Kim'e sis çöktü",
+  ozet: "Katil Kim artık karanlık ve sisli. Ölünce kalanları istediğin açıdan ya da kendi gözlerinden izleyebiliyorsun.",
+  madde: [
+    "Katil Kim: gece karanlığı, kısık lambalar ve yerde sürüklenen sis",
+    "İzlerken kamerayı fareyle çevir, tekerlekle yaklaş",
+    "T tuşu: izlediğin kişinin gözünden bak",
+    "Sol tık sıradaki, sağ tık önceki oyuncu"
+  ],
+  gorsel: "img/pmw.webp",
+  link: "https://badi-m.github.io/PEPI-MULTIVERSAL-WARFARE/", yazi: "PMW oyna"
+},
+{
   id: "pmw-genkar",
   tarih: "2026-12-31T17:21",
   kaynak: "PMW", tur: "duyuru",
