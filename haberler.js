@@ -8,6 +8,21 @@
 
 window.HABERLER = [
 {
+  id: "pmw-silah-122",
+  tarih: "2027-01-01T18:40",
+  kaynak: "PMW", tur: "duyuru",
+  baslik: "PMW silahları yenilendi",
+  ozet: "Poopi'den P.E.P.I.'ye bütün özel silahların görünümü baştan yapıldı.",
+  madde: [
+    "Altı tier'daki silahların modelleri yenilendi",
+    "Ortaçağ silahları, yiyecekler ve dört bıçak modeli de elden geçti",
+    "Altın parçalar artık metal gibi parlıyor",
+    "Topçu telsizi ve AC-130 cihazı nişan alırken ekranı kapatmıyor"
+  ],
+  gorsel: "img/pmw.webp",
+  link: "https://badi-m.github.io/PEPI-MULTIVERSAL-WARFARE/", yazi: "PMW oyna"
+},
+{
   id: "pmw-sis",
   tarih: "2027-01-01T17:11",
   kaynak: "PMW", tur: "duyuru",
