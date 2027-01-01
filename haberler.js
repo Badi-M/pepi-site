@@ -8,6 +8,22 @@
 
 window.HABERLER = [
 {
+  id: "pmw-esya-125",
+  tarih: "2027-01-01T23:42",
+  kaynak: "PMW", tur: "duyuru",
+  baslik: "PMW'de eşyalar artık elle fırlatılıyor",
+  ozet: "Sandalyeyi kap, katile fırlat. Katil Kim'de haritadan dışarı çıkma açığı da kapandı.",
+  madde: [
+    "Yerdeki eşyaları E ile al, sol tıkla fırlat, E ile bırak",
+    "Otel ve köşke vazo, sandalye, tencere, bavul gibi 33 eşya geldi",
+    "Katil Kim'de fırlatılan eşya öldürmez, savurup sersemletir",
+    "Katil Kim haritalarından ve duvarlı haritalardan dışarı çıkılamıyor",
+    "Online oynamak için herkesin 12.5.0'a geçmesi gerekiyor"
+  ],
+  gorsel: "img/pmw.webp",
+  link: "https://badi-m.github.io/PEPI-MULTIVERSAL-WARFARE/", yazi: "PMW oyna"
+},
+{
   id: "pmw-dev-124",
   tarih: "2027-01-01T22:09",
   kaynak: "PMW", tur: "duyuru",
