@@ -8,6 +8,23 @@
 
 window.HABERLER = [
 {
+  id: "pmw-ucus-127",
+  tarih: "2027-01-02T15:28",
+  kaynak: "PMW", tur: "duyuru",
+  baslik: "PMW'de Cthulhu artık uçuyor",
+  ozet: "Derin Uyanış'ta dev karşılık veriyor. Kalbi açılınca seni de alıp havalanıyor, gökte vücuduna tutunup kesiyorsun.",
+  madde: [
+    "Kolunu savuruyor, gözlerinden lazer atıyor, kanatlarıyla rüzgâr yapıyor",
+    "Altı göz bitince uçuyor: beş damarına tutunup kes, sonra kalbine sapla",
+    "Zincirde sallanırken sol tık tek bıçakla kesiyor, yarı güçte",
+    "Yarasalara zincir atıp kendini onlara çekebiliyorsun",
+    "Rütbe süreleri değişti: P.E.P.I. 4:30 altı, PEPİNO 7:30 altı",
+    "Online oynamak için herkesin 12.7.0'a geçmesi gerekiyor"
+  ],
+  gorsel: "img/pmw.webp",
+  link: "https://badi-m.github.io/PEPI-MULTIVERSAL-WARFARE/", yazi: "PMW oyna"
+},
+{
   id: "pmw-derin-126",
   tarih: "2027-01-02T13:09",
   kaynak: "PMW", tur: "duyuru",
