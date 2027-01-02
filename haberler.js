@@ -8,6 +8,24 @@
 
 window.HABERLER = [
 {
+  id: "pmw-derin-126",
+  tarih: "2027-01-02T13:09",
+  kaynak: "PMW", tur: "duyuru",
+  baslik: "PMW'de denizden dev uyandı",
+  ozet: "Yüz metrelik Cthulhu'ya zincirle tırman, altı gözünü kes, kalbine sapla. İkili battle royale ve yeni zombi haritası da geldi.",
+  madde: [
+    "Derin Uyanış: Kaos Parkuru'nun yeni haritası. Süreye göre P.E.P.I., PEPİNO ya da POOPİ rütbesi alırsın",
+    "Pepi Royale adası büyüdü ve engebeli oldu, volkan yenilendi",
+    "Pepi Royale İkili: yere düşen takım arkadaşını kaldır",
+    "Zombide Lanetli Lunapark haritası ve beş adımlık gizli görev",
+    "8 yeni alt tier silah geldi, eski zayıf silahlar güçlendi",
+    "Battle royale botları kayıyor, zıplıyor, duvardan sekiyor",
+    "Online oynamak için herkesin 12.6.0'a geçmesi gerekiyor"
+  ],
+  gorsel: "img/pmw.webp",
+  link: "https://badi-m.github.io/PEPI-MULTIVERSAL-WARFARE/", yazi: "PMW oyna"
+},
+{
   id: "pmw-esya-125",
   tarih: "2027-01-01T23:42",
   kaynak: "PMW", tur: "duyuru",
